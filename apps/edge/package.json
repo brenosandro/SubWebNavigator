@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "ipaddr.js": "^2.2.0",
-    "ws": "^8.18.3"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@types/node": "^25.3.5",
